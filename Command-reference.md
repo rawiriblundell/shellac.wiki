@@ -6,23 +6,13 @@ argsparse_are_environment_variables_enabled() {
 argsparse_option_environment_variable_name() {
 argsparse_option_environment_variable() {
 argsparse_set_option_from_environment_value() {
-__argsparse_parse_options_env_and_defaults() {
-__argsparse_index_of() {
-__argsparse_join_array() {
-__argsparse_max_length() {
-__argsparse_is_array_declared() {
-__argsparse_has_array_item() {
 argsparse_option_to_identifier() {
-__argsparse_values_array_identifier() {
-__argsparse_optstring_has_short() {
 argsparse_set_option_property() {
 argsparse_has_option_property() {
 argsparse_short_to_long() {
-__argsparse_check_declaration_conflict() {
 argsparse_use_option() {
 argsparse_option_description() {
 argsparse_check_option_type() {
-__argsparse_usage_short_line_management() {
 argsparse_usage_short() {
 argsparse_describe_parameters() {
 argsparse_usage_long() {
@@ -42,14 +32,6 @@ argsparse_are_environment_variables_enabled() {
 argsparse_option_environment_variable_name() {
 argsparse_option_environment_variable() {
 argsparse_set_option_from_environment_value() {
-__argsparse_parse_options_env_and_defaults() {
-__argsparse_check_requires() {
-__argsparse_check_missing_options() {
-__argsparse_parse_options_prepare_exclude() {
-__argsparse_parse_options_check_exclusions() {
-__argsparse_set_option() {
-__argsparse_parse_options_valuecheck() {
-__argsparse_parse_options_no_usage() {
 argsparse_parse_options() {
 argsparse_is_option_set() {
 argsparse_report() {
@@ -78,29 +60,8 @@ function opt_array() {
 function opt_flag() {
 opt_count() {
 shlib_expr_cmd() {
-_flags_debug() {
-_flags_info() {
-_flags_warn() {
-_flags_error() {
-_flags_fatal() {
 flags_loggingLevel() { echo ${__flags_level}; }
 flags_setLoggingLevel() {
-_flags_getopt_vers() {
-_flags_define() {
-_flags_underscoreName() {
-_flags_genOptStr() {
-_flags_getFlagInfo() {
-_flags_itemInList() {
-_flags_columns() {
-_flags_validBool() {
-_flags_validFloat() {
-_flags_validInt() {
-_flags_getoptStandard() {
-_flags_getoptEnhanced() {
-_flags_parseGetopt() {
-_flags_math() {
-_flags_strlen() {
-_flags_useBuiltin() { return ${__FLAGS_USE_BUILTIN}; }
 DEFINE_boolean() { _flags_define ${__FLAGS_TYPE_BOOLEAN} "$@"; }
 DEFINE_integer() { _flags_define ${__FLAGS_TYPE_INTEGER} "$@"; }
 FLAGS() {
@@ -109,6 +70,7 @@ flags_getoptIsEnh() {
 flags_getoptIsStd() {
 flags_help() {
 flags_reset() {
+
 ## array
 getArrayIndex() {
 array_insert() {
@@ -116,13 +78,13 @@ array_join() {
 array_shift() {
 array_slice() {
 toarray() {
+
 ## core
 debug_trap_err() {
 debug_err_handler() {
 debug() {
 step() {
 no_ctrl_c() {
-_no_ctrl_c() {
 prevent_path_recursion() {
 die() {
 die() {
@@ -143,6 +105,7 @@ var_is_set() { [ "${1+x}" = "x" ] && [ "${#1}" -gt "0" ]; }     # set and not nu
 var_is_unset() { [ -z "${1+x}" ]; }                             # unset
 var_is_empty() { [ "${1+x}" = "x" ] && [ "${#1}" -eq "0" ]; }   # set and null
 var_is_blank() { var_is_unset "${1}" || var_is_empty "${1}"; }  # unset, or set and null
+
 ## goodies
 8ball() {
 loading_animation() {
@@ -162,11 +125,11 @@ one_block() {
 dehex() {
 chacha20() {
 test_vector() {
-_larson_reset() {
 half_larson() {
 full_larson() {
 begin_spinner() {
 end_spinner() {
+
 ## json
 json_die() {
 json_exception() {
@@ -197,14 +160,15 @@ json_from_dkvp() {
 json_foreach() {
 json_readloop() {
 json_timestamp() {
+
 ## misc
-#       eval "${coreutil}() { command \"g${coreutil}\"  \"\${*}\"; }"
 strict_euopipefail() {
 strict_nowhitesplitting() {
 safe() {
+
 ## net
 cidr_prefix_to_mask() {
-# cdr2mask () {
+cdr2mask () {
 cidr_prefix_table() {
 format_http_code_description () {
 return_http_code_status () {
@@ -216,7 +180,6 @@ curl_delete () {
 get_dns() {
 get_gateway() {
 get_ip() {
-_sanitise_mac_addr() {
 get_mac() {
 get_next_port() {
 get_sourceforge() {
@@ -254,6 +217,7 @@ get-asn-attr() {
 test-internet() {
 software
 api
+
 ## numbers
 2dp() {
 average() {
@@ -306,8 +270,9 @@ view_key () {
 view_key_modulus() {
 view_pkcs12 () {
 website_to_hpkp_pin() {
+
 ## shell
-grep: shell/*: No such file or directory
+
 ## sys
 brew_is_installed() {
 get_cpu_slots() {
@@ -365,6 +330,7 @@ svc_start() {
 svc_restart() {
 svc_status() {
 get_virt_type() {
+
 ## text
 str_append() {
 append() {
@@ -384,20 +350,10 @@ csvwrap() {
 first() {
 str_first() {
 get_greeting() {
-_str_hash_not_found() {
-_str_hash_failed() {
-_str_hash_sha512() {
-_str_hash_sha384() {
-_str_hash_sha256() {
-_str_hash_sha224() {
-_str_hash_sha1() {
-_str_hash_md5() {
 str_hash() {
 helmet() {
-_hr_width_helper() {
 hr() {
 # hr() {
-_select_random_color() {
 str_indent() {
 indent() {
 last() {
@@ -433,7 +389,6 @@ ord() {
 str_padding() {
 str_prepend() {
 prepend() {
-_pretty_select_random_color() {
 pretty () {
 printline() {
 str_quote() {
@@ -478,12 +433,6 @@ str_trim() {
 trim() {
 str_strip() {
 strip() {
-_uuid_randchars() {
-_uuid_getmac() {
-_uuid_getnode() {
-_uuid_clockseq() {
-_uuid_format() {
-_uuid_gettime() {
 uuid_nil() {
 uuid_v1() {
 uuid_v2() {
@@ -495,8 +444,8 @@ uuid_v8() {
 uuid_pseudo() {
 uuid_gen() {
 zeropad_right() {
+
 ## units
-_temp_number_validation() {
 c_to_f() {
 f_to_c() {
 f_to_k() {
@@ -507,6 +456,7 @@ get_passwd_state() {
 get_system_accounts() {
 get_system_uids() {
 get_user_uids() {
+  
 ## utils
 get_absolute_path() {
 rolesetup() {
@@ -547,10 +497,7 @@ hash_tree () {
 swaphogs() {
 what() {
 mapfile() {
-#   mapfilehelp() {
-#   mapfile() {
 puts() {
-# puts() {
 readlink_f() {
 realpath.dirname() { REPLY=.; ! [[ $1 =~ /+[^/]+/*$|^//$ ]] || REPLY="${1%${BASH_REMATCH[0]}}"; REPLY=${REPLY
 realpath.follow() {
