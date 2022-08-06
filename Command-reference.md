@@ -1,6 +1,6 @@
 Raw list of functions:
 
->>>>>>>>> args
+## args
 argsparse_use_environment_variables() {
 argsparse_are_environment_variables_enabled() {
 argsparse_option_environment_variable_name() {
@@ -109,14 +109,14 @@ flags_getoptIsEnh() {
 flags_getoptIsStd() {
 flags_help() {
 flags_reset() {
->>>>>>>>> array
+## array
 getArrayIndex() {
 array_insert() {
 array_join() {
 array_shift() {
 array_slice() {
 toarray() {
->>>>>>>>> core
+## core
 debug_trap_err() {
 debug_err_handler() {
 debug() {
@@ -143,7 +143,7 @@ var_is_set() { [ "${1+x}" = "x" ] && [ "${#1}" -gt "0" ]; }     # set and not nu
 var_is_unset() { [ -z "${1+x}" ]; }                             # unset
 var_is_empty() { [ "${1+x}" = "x" ] && [ "${#1}" -eq "0" ]; }   # set and null
 var_is_blank() { var_is_unset "${1}" || var_is_empty "${1}"; }  # unset, or set and null
->>>>>>>>> goodies
+## goodies
 8ball() {
 loading_animation() {
 start_loading_animation() {
@@ -167,9 +167,7 @@ half_larson() {
 full_larson() {
 begin_spinner() {
 end_spinner() {
->>>>>>>>> json
-grep: json/docs: Is a directory
-grep: json/examples: Is a directory
+## json
 json_die() {
 json_exception() {
 json_open() {
@@ -199,12 +197,12 @@ json_from_dkvp() {
 json_foreach() {
 json_readloop() {
 json_timestamp() {
->>>>>>>>> misc
+## misc
 #       eval "${coreutil}() { command \"g${coreutil}\"  \"\${*}\"; }"
 strict_euopipefail() {
 strict_nowhitesplitting() {
 safe() {
->>>>>>>>> net
+## net
 cidr_prefix_to_mask() {
 # cdr2mask () {
 cidr_prefix_table() {
@@ -256,7 +254,7 @@ get-asn-attr() {
 test-internet() {
 software
 api
->>>>>>>>> numbers
+## numbers
 2dp() {
 average() {
 calc() { bc -l <<< "${*
@@ -287,7 +285,7 @@ semver_to_int() {
 sum() {
 timestamp() {
 trunc() {
->>>>>>>>> openssl
+## openssl
 # extract_cert_bundle() {
 convert_cer_to_crt() {
 convert_crt_to_pem() {
@@ -308,9 +306,9 @@ view_key () {
 view_key_modulus() {
 view_pkcs12 () {
 website_to_hpkp_pin() {
->>>>>>>>> shell
+## shell
 grep: shell/*: No such file or directory
->>>>>>>>> sys
+## sys
 brew_is_installed() {
 get_cpu_slots() {
 get_cpu_cores() {
@@ -367,7 +365,7 @@ svc_start() {
 svc_restart() {
 svc_status() {
 get_virt_type() {
->>>>>>>>> text
+## text
 str_append() {
 append() {
 carve() {
@@ -497,19 +495,19 @@ uuid_v8() {
 uuid_pseudo() {
 uuid_gen() {
 zeropad_right() {
->>>>>>>>> units
+## units
 _temp_number_validation() {
 c_to_f() {
 f_to_c() {
 f_to_k() {
 k_to_f() {
->>>>>>>>> users
+## users
 get_gid() {
 get_passwd_state() {
 get_system_accounts() {
 get_system_uids() {
 get_user_uids() {
->>>>>>>>> utils
+## utils
 get_absolute_path() {
 rolesetup() {
 basename() {
