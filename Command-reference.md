@@ -60,10 +60,10 @@
 - function opt_flag
 - opt_count
 - shlib_expr_cmd
-- flags_loggingLevel() { echo ${__flags_level}; }
+- flags_loggingLevel
 - flags_setLoggingLevel
-- DEFINE_boolean() { _flags_define ${__FLAGS_TYPE_BOOLEAN} "$@"; }
-- DEFINE_integer() { _flags_define ${__FLAGS_TYPE_INTEGER} "$@"; }
+- DEFINE_boolean
+- DEFINE_intege
 - FLAGS
 - flags_getoptInfo
 - flags_getoptIsEnh
@@ -101,20 +101,19 @@
 - status
 - status_true
 - status_false
-- var_is_set() { [ "${1+x}" = "x" ] && [ "${#1}" -gt "0" ]; }     # set and not null
-- var_is_unset() { [ -z "${1+x}" ]; }                             # unset
-- var_is_empty() { [ "${1+x}" = "x" ] && [ "${#1}" -eq "0" ]; }   # set and null
-- var_is_blank() { var_is_unset "${1}" || var_is_empty "${1}"; }  # unset, or set and null
+- var_is_set # set and not null
+- var_is_unset # unset
+- var_is_empty # set and null
+- var_is_blank # unset, or set and null
 
 ## goodies
 - 8ball
 - loading_animation
 - start_loading_animation
 - stop_loading_animation
-- loading_animation() { tput civis ; while true ; do for frame in "${active_loading_animation[@]}" ; do printf "\r%s" "${frame}" ; sleep "${loading_animation_frame_interval}" ; done ; done ; }
-- start_loading_animation() { loading_animation & loading_animation_id="${!}" ; }
-- stop_loading_animation() { kill "${loading_animation_id}" &> /dev/null ; printf "\n" ; tput cnorm ; }
-- active_loading_animation=("${classic[@]}") ; loading_animation_frame_interval="${active_loading_animation[0]}" ; unset "active_loading_animation[0]" ; trap stop_loading_animation SIGINT ; loading_animation() { tput civis ; while true ; do for frame in "${active_loading_animation[@]}" ; do printf "\r%s" "${frame}" ; sleep "${loading_animation_frame_interval}" ; done ; done ; } ; start_loading_animation() { loading_animation & loading_animation_id="${!}" ; } ; stop_loading_animation() { kill "${loading_animation_id}" &> /dev/null ; printf "\n" ; tput cnorm ; }
+- loading_animation
+- start_loading_animation
+- stop_loading_animation
 - rol
 - quarter_round
 - c
@@ -227,11 +226,6 @@
 - convert_time_to_epoch
 - dst
 - floor
-- get_epoch() { printf -- '%d\n' "${EPOCHSECONDS}"; }
-- get_epoch() { printf '%(%s)T\n' -1; }
-- get_epoch() { date -u +%s; }
-- get_epoch() { perl -e 'print($^T."\n");'; }
-- get_epoch() { curl -s -m 1 http
 - get_epoch
 - epochdays
 - int
@@ -292,12 +286,6 @@
 - host2ip
 - get_mounts
 - get_nics
-- get_uptime
-- get_uptime
-- get_uptime
-- get_uptime
-- get_uptime
-- get_uptime
 - get_uptime
 - fix_broken_links 
 - install_deb_package 
@@ -371,8 +359,8 @@
 - str_ltrim
 - ltrim
 - c2n
-- n2c() { paste -sd ',' "${1
-- n2s() { paste -sd ' ' "${1
+- n2c
+- n2s
 - printOut
 - printAuto
 - printOK
@@ -409,8 +397,8 @@
 - text_indent
 - text_invert
 - text_italic
-- text_n2c() { paste -sd ',' "${1
-- text_n2s() { paste -sd ' ' "${1
+- text_n2c
+- text_n2s
 - text_printline
 - text_strike
 - text_trim
@@ -496,7 +484,7 @@
 - mapfile
 - puts
 - readlink_f
-- realpath.dirname() { REPLY=.; ! [[ $1 =~ /+[^/]+/*$|^//$ ]] || REPLY="${1%${BASH_REMATCH[0]}}"; REPLY=${REPLY
+- realpath.dirname
 - realpath.follow
 - realpath.absolute
 - realpath.canonical
@@ -506,14 +494,13 @@
 - rev
 - seq
 - shuf
-- headOut() { head -n "${nCount}"; }
-- headOut() { cat -; }
+- headOut
 - stat_file
 - whoowns
 - get_file_age
 - tac
 - timeout
 - tput
-- ctput-null() { command tput "${@}" 2>/dev/null; }
-- ctput() { command tput "${@}"; }
+- ctput-null
+- ctput
 - validate_config
